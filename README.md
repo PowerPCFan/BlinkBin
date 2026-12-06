@@ -1,5 +1,8 @@
 # BlinkBin
 
+> [!WARNING]
+> Archived 12/6/2026 since I am not running this service anymore. Feel free to host it yourself or borrow any code since everything should still work just fine.
+
 A simple pastebin service with an open API designed to be simple and accessible for all developers. Create, retrieve, edit, and delete pastes without authentication, protected by rate limiting, proof-of-work, and temporary tokens.
 
 https://bin.blinkl.ink/
